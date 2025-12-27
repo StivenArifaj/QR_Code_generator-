@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QR Code Generator Pro</title>
+    <!-- Google Fonts: Outfit -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="background-animation"></div>
+    <div class="container">
+        <header>
+            <h1>QR Generator</h1>
+            <p>Create sleek QR codes instantly</p>
+        </header>
+
+        <div class="input-group">
+            <input type="text" placeholder="Enter text or URL" id="qrText">
+            <label for="qrText">Content</label>
+        </div>
+
+        <div id="imgBox">
+            <img src="" id="qrImage" alt="QR Code">
+            <div class="loading-spinner" id="loadingSpinner"></div>
+        </div>
+
+        <div class="action-buttons">
+            <button onclick="generateQR()" class="btn-generate">Generate QR</button>
+            <button onclick="downloadQR()" class="btn-download" id="downloadBtn"
+                style="display: none;">Download</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
